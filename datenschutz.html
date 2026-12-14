@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basecamp – Datenschutz / Privacy</title>
+<style>
+:root{color-scheme:light dark;--bg:#f2f2f7;--karte:#fff;--text:#1c1c1e;--leise:#6e6e73;--blau:#007aff}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--karte:#1c1c1e;--text:#f2f2f7;--leise:#98989d;--blau:#0a84ff}}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+header img{width:56px;height:56px;border-radius:13px}
+h1{font-size:32px;margin:0}
+h2{font-size:21px;margin:28px 0 8px}
+section.karte{background:var(--karte);border-radius:14px;padding:4px 20px 16px;margin:20px 0}
+p,li{color:var(--text)} .leise{color:var(--leise);font-size:15px}
+a{color:var(--blau)} nav{margin:4px 0 0;font-size:15px}
+</style>
+</head><body><main>
+<header><img src="icon.png" alt=""><h1>Basecamp</h1></header>
+<nav><a href="index.html">Start</a> · <a href="#de">Deutsch</a> · <a href="#en">English</a> · <a href="support.html">Support</a> · <a href="impressum.html">Impressum / Legal notice</a></nav>
+
+<section class="karte" id="de">
+<h2>Datenschutzerklärung</h2>
+<p class="leise">Stand: 14. Dezember 2026</p>
+<p><b>Kurz gesagt:</b> Basecamp ist deine persönliche Notfallmappe. Was du einträgst, bleibt auf deinem iPhone und, wenn du es willst, in deiner privaten iCloud. Wir haben keinen Server für deine Daten, kein Konto, keine Werbung, keine Analyse und kein Tracking. Wir können deine Mappe nicht lesen.</p>
+
+<h2>Verantwortlicher</h2>
+<p>Michael Meier<br>In der Löchte 9<br>44869 Bochum<br>E-Mail: basecamp.support@icloud.com</p>
+
+<h2>Daten auf deinem iPhone</h2>
+<p>Deine Einträge und Dokumente (persönliche Daten, Notfallkontakte, Gesundheit, Dokumente, Versicherungen, Finanzen und Verträge, Zuhause, Nachlass) speichert Basecamp im Speicher der App auf deinem iPhone, mit der höchsten Schutzklasse von iOS. Solange dein iPhone gesperrt ist, sind sie nicht lesbar. Basecamp sperrt sich mit Face ID, Touch ID oder dem Gerätecode, sobald du die App verlässt, und verdeckt den Inhalt im App-Umschalter. Die Daten sind Teil deines verschlüsselten Geräte-Backups.</p>
+
+<h2>iCloud-Abgleich und Verschlüsselung</h2>
+<p>Ist der Abgleich eingeschaltet (Standard, abschaltbar unter ⓘ › iCloud), speichert Basecamp deine Mappe in der privaten CloudKit-Datenbank deiner Apple-ID und gleicht sie mit deinen anderen Geräten ab. Den Speicher betreibt Apple, es gilt die Datenschutzrichtlinie von Apple. Wir haben keinen Zugriff darauf.</p>
+<ul>
+<li><b>Texte</b> wie Namen, Telefonnummern, Diagnosen, Medikamente, Versicherungsnummern und Geburtsdatum legt Basecamp in iCloud Ende-zu-Ende verschlüsselt ab. Weder Apple noch wir können sie lesen. Voraussetzung ist eine Apple-ID mit Zwei-Faktor-Authentifizierung.</li>
+<li><b>Dokumente</b> (Scans, Fotos, PDFs), <b>Blutgruppe</b> und <b>Organspende-Status</b> verschlüsselt Basecamp zusätzlich selbst mit AES-256-GCM (Apple CryptoKit), bevor sie nach iCloud gehen.</li>
+<li>Der <b>Schlüssel</b> dafür entsteht auf deinem Gerät. Basecamp legt ihn in deinem iCloud-Schlüsselbund und als Ende-zu-Ende verschlüsselte Kopie in deiner Mappe ab, damit deine anderen Geräte und die Personen, mit denen du teilst, die Daten lesen können. Wir erhalten den Schlüssel nie.</li>
+<li>Unverschlüsselt bleiben nur technische Angaben, die iCloud für den Abgleich braucht, etwa Art und Datum eines Eintrags.</li>
+<li>Ist der Schlüsselbund beim Speichern ausnahmsweise nicht erreichbar, bleibt ein Eintrag kurz unverschlüsselt, damit nichts verloren geht. Basecamp verschlüsselt ihn beim nächsten Start oder Entsperren nach.</li>
+</ul>
+
+<h2>Familienfreigabe</h2>
+<p>Wenn du es einrichtest, teilt Basecamp deine Mappe über iCloud mit den Apple-IDs, die du einlädst. Diese Personen können deine Mappe einschließlich Dokumenten lesen, aber nicht ändern. Du kannst die Freigabe jederzeit beenden.</p>
+
+<h2>Notfallpaket</h2>
+<p>Das Notfallpaket ist eine Datei, die du selbst erstellst und selbst weitergibst, zum Beispiel per AirDrop, Nachricht oder iCloud Drive. Sie ist mit AES-256-GCM verschlüsselt, der Schlüssel wird aus deinem Notfallcode abgeleitet (PBKDF2-HMAC-SHA256 mit 600.000 Runden). Ohne den Code lässt sich das Paket nicht öffnen. Wir erhalten weder das Paket noch den Code.</p>
+
+<h2>Notfallkarte und Apple Wallet</h2>
+<p>Die Notfallkarte enthält die Angaben, die du für sie auswählst, auch als QR-Code im Klartext, damit Helfer sie ohne Entsperren lesen können. Legst du die Karte in Apple Wallet ab, ist sie auch bei gesperrtem iPhone sichtbar.</p>
+<p>Apple Wallet nimmt nur signierte Karten an. Tippst du auf „Zu Apple Wallet hinzufügen“, schickt Basecamp unserem Signierserver nur die Dateinamen und Prüfsummen der Kartendateien, nie deren Inhalt. Der Signierserver läuft bei Cloudflare, Inc. (USA) als Auftragsverarbeiter. Damit nur die echte Basecamp-App ihn nutzen kann, meldet sich dein iPhone einmal über Apple App Attest an. Der Server speichert dazu eine zufällige Kennung und den öffentlichen Schlüssel dieser Anmeldung, einen Zähler der Signaturen und einen Tageszähler, der nach zwei Tagen verfällt. Name, E-Mail-Adresse oder Gesundheitsdaten erhält er nicht. Bei jeder Verbindung verarbeitet Cloudflare technisch bedingt deine IP-Adresse; wir werten sie nicht aus und speichern sie nicht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von dir gewünschten Funktion). Für die Übermittlung in die USA stützt sich Cloudflare auf das EU-US Data Privacy Framework und Standardvertragsklauseln.</p>
+
+<h2>Funktionen, die nur auf dem Gerät laufen</h2>
+<ul>
+<li><b>Kamera:</b> zum Scannen von Dokumenten. Die Texterkennung läuft auf dem Gerät.</li>
+<li><b>Apple Health:</b> Basecamp liest auf deinen Wunsch Blutgruppe, Geburtsdatum und Medikamente (ab iOS 26) und schreibt nichts in Health. Daten aus Health werden nicht weitergegeben und nicht für Werbung genutzt.</li>
+<li><b>Apple Intelligence:</b> Die Auswertung von Scans läuft auf dem Gerät. Basecamp übernimmt nichts ohne deine Bestätigung.</li>
+<li><b>Kontakte, Fotos und Dateien:</b> Du wählst sie über die Auswahl von Apple. Basecamp sieht nur, was du auswählst.</li>
+<li><b>Face ID und Touch ID:</b> Die Prüfung übernimmt iOS. Basecamp erhält keine biometrischen Daten.</li>
+<li><b>Erinnerungen:</b> lokale Mitteilungen, die dein iPhone selbst plant. Dafür fragt Basecamp nach der Erlaubnis für Mitteilungen.</li>
+</ul>
+
+<h2>Keine Weitergabe, keine Analyse</h2>
+<p>Basecamp überträgt außer den Prüfsummen an den Signierserver keine Daten an uns oder an Dritte. Es gibt keine Tracking- oder Analyse-Dienste und keine Werbenetzwerke. Hast du in den iOS-Einstellungen erlaubt, Analysedaten mit App-Entwicklern zu teilen, stellt Apple uns anonymisierte Absturzberichte bereit.</p>
+
+<h2>Gesundheitsdaten</h2>
+<p>Gesundheitsangaben in deiner Mappe sind besonders schützenswert. Sie werden nur auf deinen Geräten und in deiner privaten iCloud verarbeitet, wie oben beschrieben. Wir erhalten sie nicht.</p>
+
+<h2>Daten löschen</h2>
+<p>Einzelne Einträge löschst du direkt in der App; sie verschwinden auch aus iCloud und von deinen anderen Geräten. Unter <b>ⓘ › Daten › Alle Daten löschen</b> entfernst du nach Rückfrage und Bestätigung mit Face ID, Touch ID oder Gerätecode deine ganze Mappe auf diesem iPhone, auf deinen anderen Geräten und in iCloud. Der Schlüssel im iCloud-Schlüsselbund bleibt dabei erhalten. Löschst du nur die App, bleiben die Daten in iCloud, bis du sie in Basecamp oder in den iCloud-Einstellungen löschst.</p>
+
+<h2>App Store</h2>
+<p>Kauf und Download laufen über den App Store von Apple. Dafür gilt die Datenschutzerklärung von Apple.</p>
+
+<h2>Deine Rechte</h2>
+<p>Wir speichern keine Inhalte deiner Mappe. Die technischen Angaben des Signierservers können wir keiner Person zuordnen. Deshalb gibt es bei uns in der Regel nichts zu beauskunften oder zu löschen. Du hast dennoch die Rechte aus der DSGVO (Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit) und kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Fragen beantworten wir gern unter der oben genannten E-Mail-Adresse.</p>
+
+<h2>Änderungen</h2>
+<p>Ändert sich etwas an der App, passen wir diese Erklärung an. Es gilt die hier veröffentlichte Fassung.</p>
+</section>
+
+<section class="karte" id="en" lang="en">
+<h2>Privacy Policy</h2>
+<p class="leise">Last updated: December 14, 2026</p>
+<p><b>In short:</b> Basecamp is your personal emergency folder. What you enter stays on your iPhone and, if you choose, in your private iCloud. We have no server for your data, no account, no ads, no analytics and no tracking. We cannot read your folder.</p>
+
+<h2>Controller</h2>
+<p>Michael Meier<br>In der Löchte 9<br>44869 Bochum, Germany<br>Email: basecamp.support@icloud.com</p>
+
+<h2>Data on your iPhone</h2>
+<p>Basecamp stores your entries and documents in the app's storage on your iPhone, using the highest data protection class of iOS. While your iPhone is locked, they cannot be read. Basecamp locks with Face ID, Touch ID or your passcode as soon as you leave the app and hides its content in the app switcher. The data is part of your encrypted device backup.</p>
+
+<h2>iCloud sync and encryption</h2>
+<p>If sync is on (default, can be turned off under ⓘ › iCloud), Basecamp stores your folder in the private CloudKit database of your Apple ID and syncs it with your other devices. The storage is operated by Apple under Apple's privacy policy. We have no access to it.</p>
+<ul>
+<li><b>Texts</b> such as names, phone numbers, diagnoses, medications, policy numbers and date of birth are stored end-to-end encrypted in iCloud. Neither Apple nor we can read them. This requires an Apple ID with two-factor authentication.</li>
+<li><b>Documents</b> (scans, photos, PDFs), <b>blood type</b> and <b>organ donation status</b> are additionally encrypted by Basecamp itself with AES-256-GCM (Apple CryptoKit) before they go to iCloud.</li>
+<li>The <b>key</b> is created on your device. Basecamp stores it in your iCloud Keychain and as an end-to-end encrypted copy in your folder, so that your other devices and the people you share with can read the data. We never receive the key.</li>
+<li>Only technical information that iCloud needs for syncing, such as the type and date of an entry, remains unencrypted.</li>
+<li>If the keychain is unavailable when saving, an entry briefly stays unencrypted so that nothing is lost. Basecamp encrypts it at the next launch or unlock.</li>
+</ul>
+
+<h2>Family sharing</h2>
+<p>If you set it up, Basecamp shares your folder via iCloud with the Apple IDs you invite. They can read your folder including documents, but cannot change it. You can stop sharing at any time.</p>
+
+<h2>Emergency package</h2>
+<p>The emergency package is a file you create and hand over yourself, for example via AirDrop, Messages or iCloud Drive. It is encrypted with AES-256-GCM; the key is derived from your emergency code (PBKDF2-HMAC-SHA256 with 600,000 iterations). Without the code, the package cannot be opened. We receive neither the package nor the code.</p>
+
+<h2>Emergency card and Apple Wallet</h2>
+<p>The emergency card contains the details you choose for it, also as a plain-text QR code so that first responders can read it without unlocking. If you add the card to Apple Wallet, it is visible even when your iPhone is locked.</p>
+<p>Apple Wallet only accepts signed cards. When you tap “Add to Apple Wallet”, Basecamp sends our signing server only the file names and checksums of the card files, never their content. The signing server runs at Cloudflare, Inc. (USA) as a processor. To make sure only the genuine Basecamp app can use it, your iPhone registers once via Apple App Attest. For this the server stores a random identifier and the public key of that registration, a signature counter and a daily counter that expires after two days. It never receives your name, email address or health data. With every connection Cloudflare technically processes your IP address; we neither analyse nor store it. The legal basis is Art. 6(1)(b) GDPR (providing the feature you requested). For transfers to the USA, Cloudflare relies on the EU-US Data Privacy Framework and standard contractual clauses.</p>
+
+<h2>Features that run on the device only</h2>
+<ul>
+<li><b>Camera:</b> to scan documents. Text recognition runs on the device.</li>
+<li><b>Apple Health:</b> at your request, Basecamp reads blood type, date of birth and medications (iOS 26 or later) and writes nothing to Health. Health data is never shared or used for advertising.</li>
+<li><b>Apple Intelligence:</b> scans are analysed on the device. Basecamp adopts nothing without your confirmation.</li>
+<li><b>Contacts, photos and files:</b> you pick them with Apple's picker. Basecamp only sees what you select.</li>
+<li><b>Face ID and Touch ID:</b> iOS performs the check. Basecamp receives no biometric data.</li>
+<li><b>Reminders:</b> local notifications scheduled by your iPhone. Basecamp asks for permission to send notifications.</li>
+</ul>
+
+<h2>No sharing, no analytics</h2>
+<p>Apart from the checksums sent to the signing server, Basecamp does not send any data to us or to third parties. There are no tracking or analytics services and no ad networks. If you allowed sharing analytics with app developers in iOS Settings, Apple provides us with anonymised crash reports.</p>
+
+<h2>Health data</h2>
+<p>Health information in your folder is especially sensitive. It is processed only on your devices and in your private iCloud as described above. We never receive it.</p>
+
+<h2>Deleting data</h2>
+<p>You delete single entries directly in the app; they are also removed from iCloud and your other devices. Under <b>ⓘ › Daten › Alle Daten löschen</b>, after a confirmation and Face ID, Touch ID or your passcode, you remove your entire folder on this iPhone, on your other devices and in iCloud. The key in your iCloud Keychain is kept. If you only delete the app, the data remains in iCloud until you delete it in Basecamp or in your iCloud settings.</p>
+
+<h2>App Store</h2>
+<p>Purchase and download are handled by Apple's App Store, subject to Apple's privacy policy.</p>
+
+<h2>Your rights</h2>
+<p>We do not store any content of your folder, and we cannot link the technical data of the signing server to a person. So there is usually nothing for us to disclose or delete. You still have your rights under the GDPR (access, rectification, erasure, restriction, objection, portability) and may lodge a complaint with a data protection authority. Questions are welcome at the email address above.</p>
+
+<h2>Changes</h2>
+<p>If the app changes, we will update this policy. The version published here applies.</p>
+</section>
+</main></body></html>
